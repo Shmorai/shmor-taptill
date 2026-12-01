@@ -1,0 +1,93 @@
+{
+  "updated": "2026-12-01",
+  "date": "2026-12-01",
+  "slug": "blog/can-shops-go-card-only-refuse-cash",
+  "type": "post",
+  "title": "Can a UK Shop Go Card-Only and Refuse Cash?",
+  "description": "Can a UK shop go card-only or refuse cash? What legal tender means, what the FCA says, and the practical points to weigh before dropping cash at your till.",
+  "h1": "Can a UK shop go card-only and refuse cash?",
+  "eyebrow": "Guide · Rules",
+  "intro": "Card-only cafés, pubs and market stalls are common, and so are customers who are surprised by the sign. Is it allowed? Broadly yes: a UK business can choose which payment methods to accept, with some practical and legal points to keep in mind. This guide explains what \"legal tender\" really means, what the financial regulator has said, and what to think about before you take cash off your till. Position as of December 2026. General information, not legal advice.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1628527304948-06157ee3c8a6",
+    "alt": "A person holding a payment card near a card terminal on an orange background",
+    "credit": "Towfiqu barbhuiya",
+    "creditUrl": "https://unsplash.com/@towfiqu999999"
+  },
+  "keywords": [
+    "can shops refuse cash uk",
+    "card only business uk",
+    "is it legal to refuse cash",
+    "cashless shop rules uk",
+    "legal tender meaning",
+    "going cashless business uk",
+    "card only cafe cash refused",
+    "cash acceptance law uk",
+    "do shops have to accept cash",
+    "accept card payments only small business"
+  ],
+  "cardText": "Is it legal to refuse cash? What legal tender means in the UK, what the FCA says and what to weigh before going card-only.",
+  "sections": [
+    {
+      "h2": "Is it legal for a shop to refuse cash in the UK?",
+      "html": "<p>Yes, in general. The Financial Conduct Authority (FCA) says it has no powers to ask retailers to accept cash, and that \"retailers are free under the existing law to decide whether or not to accept cash or to only accept digital payments\" (FCA statement on access to cash). The government has said the same in response to a petition, quoted by the fact-checker Full Fact: \"The government does not plan to mandate cash acceptance\", and it remains the choice of individual businesses which forms of payment to accept (Full Fact, 2023). The position has not changed in anything we have found, but laws can change, so check GOV.UK for updates.</p><p>The same freedom works the other way. A business can also decline cards, though it must follow the rules that apply if it does take them, such as the ban on card surcharges: see <a href=\"/blog/can-you-charge-for-card-payments/\">can you charge customers for paying by card</a>.</p>"
+    },
+    {
+      "h2": "What \"legal tender\" actually means",
+      "html": "<p>Many people think banknotes and coins being \"legal tender\" means a shop must take them. It does not. The Bank of England describes legal tender as having a narrow technical meaning: if you offer to repay a debt in legal tender, the creditor cannot sue you for not repaying it. It does not oblige a shop to accept cash at the till. Full Fact notes that coins and notes are legal tender in England and Wales, but only coins in Scotland and Northern Ireland.</p><p>The rule that matters for a card-only sign is simpler: before a customer buys, the terms should be clear. A visible sign at the door and at the till avoids disputes.</p>"
+    },
+    {
+      "h2": "The access-to-cash rules are about banks, not shops",
+      "html": "<p>The Financial Services and Markets Act 2023 gave the FCA powers over cash <em>access</em>: reasonable provision of cash deposit and withdrawal services for personal and business current accounts, with rules that apply to firms the Treasury designates. This includes things like banking hubs. It is not a rule that stops a business from going card-only. It is relevant if you already take cash and need somewhere to bank it, because it affects where you can deposit takings. Check the FCA's page for the current position in your area.</p>"
+    },
+    {
+      "h2": "Practical points before you drop cash",
+      "html": "<ul><li><strong>Customers who cannot pay by card.</strong> Some customers do not have a card or prefer cash. You are free to turn them away, but think about the Equality Act 2010, which requires reasonable adjustments for disabled customers, and consider whether a fallback (a pay-by-link, a staff-assisted payment or a prepaid voucher) is sensible.</li><li><strong>Reliability.</strong> A card-only till is out of action when the network or reader fails. Keep a backup device or a mobile reader: see our guide to <a href=\"/mobile-card-readers/\">mobile card readers</a>.</li><li><strong>Fees.</strong> Without cash, every sale carries a processing fee, so compare providers: our <a href=\"/card-machine-fees/\">card machine fees guide</a> and <a href=\"/blog/pay-as-you-go-vs-subscription-card-fees/\">pay as you go vs subscription</a> post show how pricing models work.</li><li><strong>Contract terms.</strong> Check minimum terms before signing. See <a href=\"/blog/card-machine-contract-length-how-to-leave/\">card machine contract length and how to leave</a>.</li><li><strong>Tips and refunds.</strong> Decide how you will handle tips and refunds without cash: see <a href=\"/blog/tips-on-card-payments-uk-business/\">card tips rules for UK businesses</a>.</li></ul>"
+    },
+    {
+      "h2": "How to tell customers",
+      "html": "<p>Put a clear \"card and contactless only\" notice at the entrance, on your menu or price list, on your website and at the till, so customers know before they order. Be consistent: staff should not make exceptions that confuse others. If you run events or a market stall, mention it in advance online.</p><p>Choosing a card-only setup is a business decision with real costs and benefits. Compare providers on our <a href=\"/card-machines/\">card machine comparison</a> before you commit.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is it legal for a shop to refuse cash in the UK?",
+      "a": "Generally yes. The FCA says retailers are free under existing law to decide whether to accept cash or only digital payments, as of December 2026."
+    },
+    {
+      "q": "Does legal tender mean a shop must take cash?",
+      "a": "No. Legal tender has a narrow technical meaning about settling debts. It does not require a shop to accept cash at the till."
+    },
+    {
+      "q": "Can a business refuse card payments too?",
+      "a": "Yes, businesses can choose their payment methods. If they do accept cards, they cannot add a surcharge for consumer card payments."
+    },
+    {
+      "q": "Do card-only businesses have to make adjustments for disabled customers?",
+      "a": "The Equality Act 2010 requires service providers to make reasonable adjustments for disabled people. What is reasonable depends on the business, so consider asking an adviser."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FCA: Financial Services & Markets Act 2023 gives FCA new powers to protect access to cash",
+      "url": "https://www.fca.org.uk/news/statements/financial-services-markets-act-2023-gives-fca-new-powers-protect-access-cash"
+    },
+    {
+      "title": "Full Fact: Shops can refuse to take cash even though it's legal tender",
+      "url": "https://fullfact.org/online/legal-tender-cash-in-shops/"
+    },
+    {
+      "title": "Equality Act 2010, section 20: duty to make adjustments (legislation.gov.uk)",
+      "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/20"
+    },
+    {
+      "title": "House of Commons Library: Access to cash and banking services",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-9453/"
+    }
+  ],
+  "related": [
+    "card-machines",
+    "card-machines-for-shops",
+    "blog/can-you-charge-for-card-payments"
+  ]
+}
