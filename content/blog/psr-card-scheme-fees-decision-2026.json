@@ -1,0 +1,86 @@
+{
+  "updated": "2026-12-03",
+  "date": "2026-12-03",
+  "slug": "blog/psr-card-scheme-fees-decision-2026",
+  "type": "post",
+  "title": "PSR Card Scheme Fees Decision: What It Means for You",
+  "description": "The PSR's July 2026 decision on Visa and Mastercard scheme fees explained for UK small businesses: what changes, when, and what it means for card machine costs.",
+  "h1": "The PSR's card scheme fees decision: what it means for your card machine costs",
+  "eyebrow": "News · Fees",
+  "intro": "In July 2026 the Payment Systems Regulator (PSR) published its final decision on the fees Visa and Mastercard charge for running card payments in the UK. It does not cut your card machine fees overnight, and it does not cap anything, but it does change how transparent those fees must be and when. This guide explains in plain English what was decided, the dates, what small merchants can and cannot expect, and the questions worth asking your provider. Position as of December 2026. General information, not financial advice.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Card_Payment_%28176811287%29.jpeg/1920px-Card_Payment_%28176811287%29.jpeg",
+    "alt": "A customer holding a bank card to a card payment terminal",
+    "credit": "Mañico / CC0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Card_Payment_(176811287).jpeg"
+  },
+  "keywords": [
+    "psr card scheme fees decision",
+    "visa mastercard scheme fees uk",
+    "card scheme and processing fees",
+    "card machine fees going up",
+    "scheme fees explained",
+    "interchange vs scheme fees",
+    "psr market review card fees",
+    "card processing fees small business uk",
+    "card fees transparency uk",
+    "will card machine fees go down",
+    "payment systems regulator card fees"
+  ],
+  "cardText": "What the PSR decided about Visa and Mastercard scheme fees in July 2026, the dates, and what small businesses should do.",
+  "sections": [
+    {
+      "h2": "What did the PSR decide about card scheme fees?",
+      "html": "<p>The PSR's market review of card scheme and processing fees concluded, in March 2025, that Mastercard and Visa face ineffective competitive constraints on the acquiring side of the market, that they do not give acquirers clear enough information about their fees, and that fees have risen substantially in recent years. In July 2026 it published its final decision (PS26/1) adopting two remedies (PSR, July 2026):</p><ul><li><strong>Information, transparency and complexity (ITC).</strong> The schemes must give acquirers clearer, more detailed fee information, which acquirers can pass to merchants through their contracts.</li><li><strong>Pricing governance.</strong> The schemes must produce better evidence showing how they make pricing decisions, so the regulator can judge whether the market is working well.</li></ul><p>The PSR also says it is moving to implement a separate financial-reporting remedy to understand the schemes' UK profitability. Under government plans the PSR is being consolidated into the Financial Conduct Authority (FCA), and the decision notes that future PSR action should be read as including the FCA.</p>"
+    },
+    {
+      "h2": "When do the changes start?",
+      "html": "<p>The PSR sets out two timelines:</p><ul><li><strong>Pricing governance:</strong> the schemes must implement it within four months of the July 2026 publication, so relevant fee decisions are compliant from <strong>November 2026</strong>.</li><li><strong>Transparency (ITC):</strong> a longer 12-month implementation period, with the schemes complying with the substantive requirements from <strong>July 2027</strong>.</li></ul><p>So most of the practical improvement in fee information is still some months away. A merchant looking at a statement today will not see a different layout simply because of this decision.</p>"
+    },
+    {
+      "h2": "Scheme fees, interchange and your own rate: who charges what?",
+      "html": "<p>A card payment involves several layers of cost, and the PSR decision targets only one of them.</p><ul><li><strong>Interchange</strong> is paid between banks and is capped for UK consumer cards at 0.2% for debit and 0.3% for credit (see our notes on <a href=\"/card-machine-fees/\">card machine fees</a>). That is a different regime from this decision.</li><li><strong>Scheme and processing fees</strong> are charged by Visa and Mastercard to acquirers. This is what the PSR decision covers.</li><li><strong>The acquirer's or provider's own margin and fees</strong>, such as a pay-as-you-go percentage, monthly rental or terminal charges, are set by the provider you choose.</li></ul><p>If you are on a flat pay-as-you-go rate, the provider absorbs scheme-fee changes within that rate, so you may never see them. If you are on a pricing model that itemises costs, better information from the schemes is what should eventually make the statement easier to follow.</p>"
+    },
+    {
+      "h2": "What it does not do",
+      "html": "<ul><li><strong>It does not cap scheme fees.</strong> The remedies are about transparency and accountability, not price limits. The PSR's review did find fees had risen with no clear evidence they were set on the basis of detailed cost analysis, but it did not reach firm conclusions on the schemes' UK profitability.</li><li><strong>It does not guarantee lower merchant rates.</strong> Better information is meant to support more accurate billing and better-informed choices, particularly about optional services and avoidable behavioural fees, rather than forcing a cut.</li><li><strong>It does not change your contract.</strong> Fixed terms, rentals and exit fees still apply; see how to leave a <a href=\"/blog/card-machine-contract-length-how-to-leave/\">card machine contract</a>.</li></ul><p>Other PSR work, such as fees on UK-EEA cross-border card payments, is a separate piece of work, so check the regulator's pages for the latest position.</p>"
+    },
+    {
+      "h2": "What small businesses can do now",
+      "html": "<ol><li><strong>Know your pricing model.</strong> Flat rate, blended or itemised? Our guide to <a href=\"/blog/pay-as-you-go-vs-subscription-card-fees/\">pay as you go vs subscription</a> explains the differences.</li><li><strong>Ask for a summary box.</strong> Providers must supply a clear summary of costs, as covered in our <a href=\"/blog/card-machine-quote-summary-box/\">quote summary box guide</a>. Use it to compare like with like.</li><li><strong>Ask how fee changes are passed on.</strong> Check your contract for how and when your rate can change and how much notice you get.</li><li><strong>Review once a year.</strong> If your rate or monthly total has risen, compare alternatives on the <a href=\"/card-machines/\">card machines page</a> and see <a href=\"/switch-card-machine-provider/\">switching provider</a>.</li></ol><p>Do not expect a fall in fees just because of this decision; plan on better information over the next year instead.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will the PSR decision lower my card machine fees?",
+      "a": "Not directly. It requires Visa and Mastercard to be more transparent about the fees they charge acquirers and to explain their pricing decisions. It does not cap those fees or set merchant rates, as of December 2026."
+    },
+    {
+      "q": "When do the new PSR requirements start?",
+      "a": "The pricing governance requirements apply to the schemes' relevant fee decisions from November 2026, and the substantive transparency requirements apply from July 2027, according to the PSR's July 2026 decision."
+    },
+    {
+      "q": "What are scheme fees on a card machine statement?",
+      "a": "They are charges made by the card schemes, Visa and Mastercard, to acquirers for using their networks. Providers either itemise them or include them in a blended or flat rate, depending on the pricing model."
+    },
+    {
+      "q": "Is the PSR being merged into the FCA?",
+      "a": "The PSR says the government plans to consolidate it into the Financial Conduct Authority, so future PSR action is to be read as including the FCA. Check the FCA's website for current responsibilities."
+    }
+  ],
+  "sources": [
+    {
+      "title": "PSR: Market review of card scheme and processing fees, final decision PS26/1 (July 2026)",
+      "url": "https://www.psr.org.uk/media/yagji0jn/ps26-1-final-decision-itc-and-pg-jul-2026-v4.pdf"
+    },
+    {
+      "title": "PSR: Latest news",
+      "url": "https://www.psr.org.uk/news-and-updates/latest-news/news/"
+    }
+  ],
+  "related": [
+    "card-machine-fees",
+    "blog/card-machine-quote-summary-box",
+    "blog/pay-as-you-go-vs-subscription-card-fees"
+  ]
+}
