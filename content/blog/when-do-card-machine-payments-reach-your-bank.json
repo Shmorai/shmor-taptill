@@ -1,0 +1,89 @@
+{
+  "updated": "2026-12-05",
+  "date": "2026-12-05",
+  "slug": "blog/when-do-card-machine-payments-reach-your-bank",
+  "type": "post",
+  "title": "When Do Card Machine Payments Reach Your Bank?",
+  "description": "How long do card machine payouts take in the UK? Authorisation, settlement and payout explained, what SumUp and Square say, and what to ask first.",
+  "h1": "When does the money from a card machine reach your bank account?",
+  "eyebrow": "Guide · Cash flow",
+  "intro": "A customer taps their card and the terminal says \"approved\", but that is not the same as cash in your account. For a café paying a supplier on Friday or a market trader restocking on Monday, payout timing matters as much as the headline rate. This guide explains the steps between tap and payout, what two big providers say on their own pages, and what to ask any provider before you commit. Position as of December 2026; always check the provider's current terms.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Kontaktfeld.Kreditkarte.EMV-Standard.jpg/1920px-Kontaktfeld.Kreditkarte.EMV-Standard.jpg",
+    "alt": "Close-up of the contact area of a chip on a bank card",
+    "credit": "Bautsch / CC0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Kontaktfeld.Kreditkarte.EMV-Standard.jpg"
+  },
+  "keywords": [
+    "card machine payout time",
+    "how long do card machine payments take uk",
+    "card machine settlement times",
+    "next day payout card machine",
+    "when do card payments reach my bank",
+    "card reader payout speed",
+    "card machine weekend payouts",
+    "sumup payout time",
+    "square payout time uk",
+    "card machine cash flow small business"
+  ],
+  "cardText": "Authorisation, settlement and payout explained, what SumUp and Square state about timing, and questions to ask before you sign.",
+  "sections": [
+    {
+      "h2": "Authorisation, settlement and payout: three different steps",
+      "html": "<p>When a customer pays by card, at least three things happen, and they run on different clocks:</p><ul><li><strong>Authorisation:</strong> within seconds, the customer's bank approves the payment. The terminal shows \"approved\", but your money has not moved.</li><li><strong>Settlement:</strong> the transaction is cleared and the funds are passed through the card payment system to your provider.</li><li><strong>Payout:</strong> your provider sends the net amount (after its fees) to your bank account or business account.</li></ul><p>Providers often use \"settlement\" and \"payout\" loosely, so when you read a promise like \"next day\", find out exactly what is next day: money in your bank, or money in an account held with the provider. Our <a href=\"/card-machine-fees/\">card machine fees guide</a> covers the fee side of the same transaction.</p>"
+    },
+    {
+      "h2": "What SumUp says about payout timing",
+      "html": "<p>SumUp's own UK card reader page says card payments reach a <strong>SumUp Business Account</strong> by 7am the next day, including weekends and bank holidays. Its comparison page adds that payouts to an external bank account arrive within 1 to 2 business days (SumUp, as of December 2026).</p><p>The key detail is the account. Next-day access applies to money landing in a SumUp Business Account; if you want it in your existing bank, expect the longer timing or an onward transfer. SumUp's own pages are not fully consistent on every figure, so confirm the current terms for your plan when you sign up.</p>"
+    },
+    {
+      "h2": "What Square says about payout timing",
+      "html": "<p>Square's UK comparison page says funds can arrive \"as fast as the next day as standard\", and that it offers Instant Transfers, which give access to funds in minutes for a fee (Square, as of December 2026). The page does not give the amount of that fee or say how weekends and bank holidays are treated, and a different Square comparison table gives \"1 to 2 business days\" for standard payouts. Treat the speed as a headline and read the payout terms, including the fee for instant transfers, before relying on it.</p>"
+    },
+    {
+      "h2": "Why the headline speed may not match your first week",
+      "html": "<p>Even with a fast headline, check for these points in the provider's terms:</p><ul><li><strong>Business days vs calendar days:</strong> a Friday evening sale can mean Monday or Tuesday if weekends are not covered.</li><li><strong>Cut-off times:</strong> sales after a certain time may count as the next day's.</li><li><strong>New-account checks:</strong> providers can run identity and risk checks, and may hold or delay payouts while they do. Read the terms on holds and reserves.</li><li><strong>Where the money goes:</strong> a provider's own account versus your existing bank.</li><li><strong>Fees for faster payouts:</strong> instant transfer options may be charged on top of your card rate.</li></ul><p>Quoted providers should give these details in their paperwork. The PSR summary box rules described in our guide to <a href=\"/blog/card-machine-quote-summary-box/\">reading a card machine quote</a> help you compare costs, but timing and holds are worth asking about directly.</p>"
+    },
+    {
+      "h2": "Questions to ask before you sign up",
+      "html": "<ul><li>When exactly will a sale made on Saturday afternoon reach my account, and which account?</li><li>Do weekends and bank holidays count?</li><li>Is there any fee for standard payouts, or for faster ones?</li><li>Under what circumstances can you delay or hold my payouts, and how will you tell me?</li><li>Can I choose my payout account and change it later?</li></ul><p>Get the answers in writing and keep them with your contract. If you are comparing types of provider, see <a href=\"/card-machines/\">card machine providers</a> and <a href=\"/blog/pay-as-you-go-vs-subscription-card-fees/\">pay as you go vs subscription fees</a>. If your cash flow is tight, factor payout timing into your <a href=\"/switch-card-machine-provider/\">decision to switch provider</a> too, and note the rules on <a href=\"/blog/card-machine-contract-length-how-to-leave/\">contract length and leaving early</a>.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does it take for card machine money to reach my bank?",
+      "a": "It depends on the provider and account. Some providers state next-day payouts to their own business account; payouts to an external bank can take one to two business days. Check your provider's current terms, as of December 2026."
+    },
+    {
+      "q": "Do card machine payouts happen at weekends?",
+      "a": "Some providers say so for certain account types (SumUp states it for its Business Account), others do not say. Ask whether weekends and bank holidays count for your plan."
+    },
+    {
+      "q": "Can a provider hold back my money?",
+      "a": "Providers can apply checks and, under their terms, may delay or hold payouts. Read the terms on holds and reserves before you sign, and ask how and when you would be told."
+    },
+    {
+      "q": "Is the money I receive the full amount of the sale?",
+      "a": "No. Providers send the amount after deducting their fees, so the payout is net of your rate, and any other charges in your agreement."
+    }
+  ],
+  "related": [
+    "card-machine-fees",
+    "blog/pay-as-you-go-vs-subscription-card-fees",
+    "switch-card-machine-provider"
+  ],
+  "sources": [
+    {
+      "title": "SumUp card reader: payouts and Business Account (SumUp UK)",
+      "url": "https://www.sumup.com/en-gb/card-reader/"
+    },
+    {
+      "title": "SumUp vs Square comparison (SumUp UK)",
+      "url": "https://www.sumup.com/en-gb/compare/sumup-vs-square/"
+    },
+    {
+      "title": "Square vs SumUp comparison (Square UK)",
+      "url": "https://squareup.com/gb/en/compare/square-vs-sumup"
+    }
+  ]
+}
