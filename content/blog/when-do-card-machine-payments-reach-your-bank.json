@@ -70,7 +70,8 @@
   "related": [
     "card-machine-fees",
     "blog/pay-as-you-go-vs-subscription-card-fees",
-    "switch-card-machine-provider"
+    "switch-card-machine-provider",
+    "blog/card-machine-offline-mode"
   ],
   "sources": [
     {
