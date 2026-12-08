@@ -1,0 +1,89 @@
+{
+  "updated": "2026-12-08",
+  "date": "2026-12-08",
+  "slug": "blog/card-machine-offline-mode",
+  "type": "post",
+  "title": "Card Machine Offline Mode: Can You Still Take Payments?",
+  "description": "Can a UK card machine take payments with no signal? How offline mode works on Square and SumUp, the risk of declines, and a Christmas trading checklist.",
+  "h1": "Card machine offline mode: what happens when the signal drops?",
+  "eyebrow": "Guide · Keeping trading",
+  "intro": "A busy Christmas Saturday is the worst time for the Wi-Fi to fail. Some card machines and readers can keep accepting payments offline and send them for approval later, but the trade-off is that you carry the risk if a payment is declined. This guide explains how offline mode works, what two major providers say in their own documentation, and what to check before the festive trading days. Position as of December 2026.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Baba_Food_%26_Wine_24-hour_convenience_store_with_illuminated_shopfront_in_early_morning%2C_High_Street%2C_Gillingham%2C_Kent_-_5_October_2025.jpg/1920px-Baba_Food_%26_Wine_24-hour_convenience_store_with_illuminated_shopfront_in_early_morning%2C_High_Street%2C_Gillingham%2C_Kent_-_5_October_2025.jpg",
+    "alt": "Illuminated convenience store shopfront on a high street in the early morning",
+    "credit": "OathOn / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Baba_Food_%26_Wine_24-hour_convenience_store_with_illuminated_shopfront_in_early_morning,_High_Street,_Gillingham,_Kent_-_5_October_2025.jpg"
+  },
+  "keywords": [
+    "card machine offline mode",
+    "card machine no internet",
+    "can card machines work offline",
+    "take card payments without wifi",
+    "square offline payments",
+    "sumup offline payments",
+    "card reader no signal",
+    "offline card payments declined risk",
+    "card machine christmas trading",
+    "card machine not working what to do"
+  ],
+  "cardText": "How offline mode works on card machines, who carries the risk if a payment is declined, and what to check before Christmas.",
+  "sections": [
+    {
+      "h2": "How offline mode works",
+      "html": "<p>Normally a card machine contacts the bank or acquirer to approve each payment in real time. In offline mode the device <strong>provisionally approves the payment on the device itself</strong> and stores it, then sends it for authorisation when it reconnects. That keeps the queue moving, but it means the cardholder's bank has not yet said yes. SumUp's developer documentation describes exactly this: offline transactions are provisionally approved on the device without real-time authorisation, and the merchant carries the risk for any that are declined later during reconciliation.</p><p>So offline mode is a backup for short outages, not a replacement for a connection. It is also not available on every device or every plan.</p>"
+    },
+    {
+      "h2": "What Square says about offline payments",
+      "html": "<p>Square's UK help article (checked December 2026) gives specific details:</p><ul><li><strong>Time limits.</strong> On Square Reader (2nd generation, and 1st generation v3) and Square Stand, an offline session lasts 24 hours. Pending offline payments expire after 72 hours if they are not uploaded, and expired payments cannot be retrieved or reprocessed. Square strongly recommends uploading within 24 hours.</li><li><strong>Supported hardware.</strong> Square Register, Terminal, Handheld, Stand and some Readers. The 1st generation Reader v1 and v2 are not supported.</li><li><strong>What does not work offline.</strong> Physical contactless cards, Tap to Pay, manually entered cards and Square Gift Cards are excluded, while digital wallet taps such as Apple Pay and Google Pay still work.</li><li><strong>Your risk.</strong> You will not receive notifications for declined payments, and you are responsible for any expired, declined or disputed payments accepted offline.</li><li><strong>Your limit.</strong> You set your own maximum amount per offline transaction in the app or Dashboard.</li></ul><p>The article also says offline payments were due to be enabled automatically on devices unless you opt out, so check your own settings rather than assuming.</p>"
+    },
+    {
+      "h2": "What SumUp says",
+      "html": "<p>SumUp's developer documentation says offline payments are supported on its Solo and Solo Lite readers when used with a compatible phone or tablet app, for Visa and Mastercard, and that Tap to Pay on a phone is not supported. It says sessions are constrained by merchant limits, total stored volume and session duration, but does not publish numbers on that page. Ask SumUp directly whether offline mode is enabled for your account and what the limits are before you rely on it. SumUp's help centre also has a dedicated article on offline transactions.</p><p>For how provider choices differ more broadly, see our guides to <a href=\"/card-machines/\">card machine providers</a> and <a href=\"/mobile-card-readers/\">mobile card readers</a>.</p>"
+    },
+    {
+      "h2": "Christmas trading checklist for your card machine",
+      "html": "<ul><li><strong>Know the bank holidays.</strong> GOV.UK lists 25 December (Friday) and a substitute day on Monday 28 December in England, Wales and Scotland, then 1 January 2027, with Scotland also taking Monday 4 January. Check your provider's help pages for when takings are paid out around bank holidays; our guide to <a href=\"/blog/when-do-card-machine-payments-reach-your-bank/\">when card payments reach your bank</a> explains why timing varies.</li><li><strong>Check your offline settings and limits</strong> now, not during an outage, and decide a sensible maximum per offline sale.</li><li><strong>Keep a backup.</strong> A second reader, a phone hotspot, or cash and a bank-transfer option for emergencies.</li><li><strong>Charge and update.</strong> Fully charge devices, install pending app and firmware updates in quieter hours, and carry spare paper rolls if you print receipts.</li><li><strong>Agree your tips process.</strong> See our guide to <a href=\"/blog/tips-on-card-payments-uk-business/\">card tips for UK businesses</a>.</li><li><strong>Know who to call.</strong> Save your provider's support number and your account details somewhere you can reach without the card machine.</li></ul>"
+    },
+    {
+      "h2": "If an offline payment is declined later",
+      "html": "<p>Because the approval comes after the customer has left, a declined offline payment usually cannot be fixed on the spot. Keep a record of every sale taken offline (time, amount, item) so you can match it to your provider's report once the device reconnects, and contact the customer yourself if the provider tells you a payment failed. Setting a low offline limit, and asking for a second payment method on high-value sales, reduces the exposure. Disputed payments are a separate matter: see our guide to <a href=\"/blog/card-chargebacks-small-business/\">card chargebacks for small businesses</a>.</p><p class=\"note\"><strong>General information, not financial advice.</strong> Features, limits and plans change; check your provider's current terms.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a card machine take payments without internet?",
+      "a": "Some can. Square and SumUp both document offline modes on certain devices, where payments are provisionally approved on the device and sent for authorisation when it reconnects. Availability, limits and the cards supported vary, so check with your provider."
+    },
+    {
+      "q": "Who pays if an offline card payment is declined?",
+      "a": "Under both Square's help article and SumUp's developer documentation, the merchant carries the risk of payments declined after being taken offline."
+    },
+    {
+      "q": "Do I need to turn offline mode on?",
+      "a": "It depends on the provider and device. Square lets you switch offline payments on or off and set a maximum amount per transaction. For SumUp, ask the provider whether it is enabled for your account."
+    }
+  ],
+  "related": [
+    "mobile-card-readers",
+    "card-machines",
+    "blog/when-do-card-machine-payments-reach-your-bank"
+  ],
+  "sources": [
+    {
+      "title": "Square UK: Process card payments with Offline Mode",
+      "url": "https://squareup.com/help/gb/en/article/7777-process-card-payments-with-offline-mode"
+    },
+    {
+      "title": "SumUp developer documentation: Offline payments",
+      "url": "https://developer.sumup.com/terminal-payments/offline-payments/"
+    },
+    {
+      "title": "SumUp Support Centre: Offline transactions",
+      "url": "https://help.sumup.com/en-GB/articles/7F43YXo1ujLDt9cUm77zfe-article-offline-transactions"
+    },
+    {
+      "title": "GOV.UK: UK bank holidays",
+      "url": "https://www.gov.uk/bank-holidays"
+    }
+  ]
+}
