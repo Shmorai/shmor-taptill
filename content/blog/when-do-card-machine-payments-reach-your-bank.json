@@ -71,7 +71,8 @@
     "card-machine-fees",
     "blog/pay-as-you-go-vs-subscription-card-fees",
     "switch-card-machine-provider",
-    "blog/card-machine-offline-mode"
+    "blog/card-machine-offline-mode",
+    "blog/card-machine-refunds-uk-rules"
   ],
   "sources": [
     {

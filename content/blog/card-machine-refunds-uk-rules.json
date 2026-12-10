@@ -1,0 +1,89 @@
+{
+  "title": "Refunds on a Card Machine: UK Rules for Shops",
+  "description": "How to refund a customer paid by card in the UK: the 14-day rule, refunding to the same card, no refund fee, and what to check with your card machine provider.",
+  "h1": "Refunds on a card machine: what UK shops need to know",
+  "eyebrow": "Guide · Everyday trading",
+  "intro": "Post-Christmas returns mean more refunds across tills and card readers. When a customer is legally entitled to a refund, UK law sets rules on speed, payment method and fees. This guide covers those rules and what to ask your card machine provider about processing refunds and fees. General information, not legal or financial advice. Position as of December 2026.",
+  "cardText": "The UK rules on refunding card payments, and what to check with your card machine provider before the January returns rush.",
+  "keywords": [
+    "refund customer card machine",
+    "card machine refund uk",
+    "refund to same card",
+    "consumer rights act refund 14 days",
+    "how to refund card payment shop",
+    "card machine refund fees",
+    "refund without receipt card payment",
+    "returns policy shop uk",
+    "refund by card or cash",
+    "small business refunds uk"
+  ],
+  "sections": [
+    {
+      "h2": "When you must refund by law",
+      "html": "<p>Not every return is a legal right. Under UK law, a customer who rejects faulty or misdescribed goods within the short-term right has a legal right to a refund. Changing your mind about an in-store purchase is different: many shops allow it, but that is usually your own returns policy. GOV.UK's guidance for businesses on accepting returns and giving refunds explains the distinction.</p><p>Online and distance sales have their own cancellation rules under the Consumer Contracts Regulations 2013, which are separate from the position in store.</p>"
+    },
+    {
+      "h2": "The 14-day rule",
+      "html": "<p>Where a refund is due after a consumer rejects goods, section 20 of the Consumer Rights Act 2015 says the trader must refund <strong>without undue delay and in any event within 14 days</strong> beginning with the day the trader agrees the consumer is entitled to a refund. The clock starts when you agree, so deal with these cases promptly rather than letting them sit.</p><p>In practice, processing a card refund through your terminal on the day makes it simple, though the money may take a few days to appear on the customer's statement. That timing is down to their bank, so tell the customer it may not be instant. Our guide to <a href=\"/blog/when-do-card-machine-payments-reach-your-bank/\">when card machine payments reach your bank</a> covers the settlement side.</p>"
+    },
+    {
+      "h2": "Refund to the same card, with no fee",
+      "html": "<ul><li><strong>Same means of payment.</strong> The Act says to refund using the same means of payment the consumer used, unless they expressly agree otherwise. For a card sale, that means back to the same card.</li><li><strong>No refund fee.</strong> You must not charge the consumer a fee for the refund.</li><li><strong>Cash.</strong> Handing back cash for a card sale is only appropriate if the customer expressly agrees.</li></ul><p>Take care with any 'store credit only' sign: it does not override a legal right to a refund where one applies. Our guide to <a href=\"/blog/can-you-charge-for-card-payments/\">whether you can charge for card payments</a> explains related rules on card surcharges.</p>"
+    },
+    {
+      "h2": "What to ask your card machine provider",
+      "html": "<p>Provider policies differ and there is no single rule covering all of them, so ask yours directly:</p><ul><li>How do I refund on the terminal, and is a card needed present, or can I refund remotely from the dashboard?</li><li>Are there staff permission settings or a PIN to control who can refund?</li><li>Is there a fee to process a refund, and are fees on the original sale returned? Policies vary by provider.</li><li>How long do refunds take to reach the customer's account?</li><li>Are there limits on refunding after a certain number of days?</li></ul><p>Compare these points when choosing or switching provider. See our <a href=\"/card-machines/\">card machine comparison</a> and <a href=\"/card-machine-fees/\">card machine fees guide</a>.</p>"
+    },
+    {
+      "h2": "A simple refunds routine for busy shops",
+      "html": "<ul><li>Write your returns policy so staff apply it consistently, and display it.</li><li>Ask for proof of purchase where you can, and check the item.</li><li>Limit who can refund on the terminal and log each one.</li><li>Refund to the original card and give the customer the receipt.</li><li>Keep records for your accounts.</li></ul>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long do I have to refund a customer in the UK?",
+      "a": "If a customer is entitled to a refund after rejecting goods, the Consumer Rights Act 2015 says without undue delay and within 14 days beginning with the day you agree they are entitled to it."
+    },
+    {
+      "q": "Can I refund a card payment in cash?",
+      "a": "The Act requires the refund to use the same means of payment unless the consumer expressly agrees otherwise, so a card sale should normally be refunded to the same card."
+    },
+    {
+      "q": "Can I charge a fee for processing a refund?",
+      "a": "No. Section 20 says the trader must not impose any fee on the consumer in respect of the refund."
+    },
+    {
+      "q": "Do I have to give a refund if the customer simply changed their mind in store?",
+      "a": "Not as a legal right in most cases. It is your returns policy, though distance sales have separate cancellation rights."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Consumer Rights Act 2015, section 20: Right to a refund (legislation.gov.uk)",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/20"
+    },
+    {
+      "title": "Accepting returns and giving refunds (GOV.UK)",
+      "url": "https://www.gov.uk/accepting-returns-and-giving-refunds"
+    },
+    {
+      "title": "Consumer Contracts Regulations 2013, regulation 34 (legislation.gov.uk)",
+      "url": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/34"
+    }
+  ],
+  "updated": "2026-12-10",
+  "date": "2026-12-10",
+  "slug": "blog/card-machine-refunds-uk-rules",
+  "type": "post",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1556742212-5b321f3c261b",
+    "alt": "A shop worker holding a white card payment terminal",
+    "credit": "Clay Banks",
+    "creditUrl": "https://unsplash.com/@claybanks"
+  },
+  "related": [
+    "card-machines-for-shops",
+    "card-machine-fees",
+    "blog/when-do-card-machine-payments-reach-your-bank"
+  ]
+}
