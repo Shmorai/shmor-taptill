@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-16",
+  "updated": "2026-12-12",
   "slug": "tap-to-pay-on-phone",
   "title": "Tap to Pay on iPhone and Android: Take Cards on Your Phone",
   "description": "Take contactless card payments on your phone with no card machine: how Tap to Pay on iPhone and Android works in the UK, which providers offer it, and limits.",
@@ -32,6 +32,14 @@
       "html": "<div class=\"table-wrap\"><table><thead><tr><th>Pros</th><th>Cons</th></tr></thead><tbody><tr><td>No hardware to buy or carry</td><td>Contactless only: no chip and PIN for cards that need it</td></tr><tr><td>Set up in minutes</td><td>No printed receipts (digital receipts instead)</td></tr><tr><td>Great back-up if a terminal fails</td><td>Uses your phone battery and data</td></tr><tr><td>Usually the same rate as the provider’s reader</td><td>Not ideal for busy counters</td></tr></tbody></table></div>"
     },
     {
+      "h2": "Questions to ask a provider before you rely on Tap to Pay",
+      "html": "<p>Tap to Pay uses the same payment services as a physical reader, so the provider's terms matter as much as the phone. Before you switch it on, ask:</p><ul><li><strong>Which phones and software versions are supported?</strong> Providers publish lists and they change, so check the current one rather than assuming your phone qualifies.</li><li><strong>What are the fees?</strong> Compare the percentage, any monthly or per-transaction charge and any difference for keyed or invoiced payments. See <a href=\"/card-machine-fees/\">card machine fees</a> for the cost types.</li><li><strong>When does the money arrive?</strong> Payout timing is set by the provider; see <a href=\"/blog/when-do-card-machine-payments-reach-your-bank/\">when do card machine payments reach your bank?</a></li><li><strong>How do refunds and chargebacks work?</strong> Our guides cover <a href=\"/blog/card-machine-refunds-uk-rules/\">refunds</a> and <a href=\"/blog/card-chargebacks-small-business/\">chargebacks</a>.</li><li><strong>What happens if the phone is lost, broken or offline?</strong> Ask how to stop access to the account quickly and whether you can take payments with no signal.</li></ul>"
+    },
+    {
+      "h2": "When a phone is enough, and when a terminal or EPOS is better",
+      "html": "<p>Tap to Pay suits market traders, mobile tradespeople, pop-ups and businesses that want a back-up. It is less suited to a busy counter where staff need printed receipts, stock control, table service or several people taking payments at once. In those cases a dedicated <a href=\"/mobile-card-readers/\">mobile card reader</a>, a full terminal or an <a href=\"/epos-systems/\">EPOS system</a> may be easier to run. A sensible approach is to treat the phone as your second payment method even if you choose a terminal as your main one.</p>"
+    },
+    {
       "h2": "Contactless limits on Tap to Pay",
       "html": "<p>Card contactless limits apply in the same way as on a terminal. In March 2026 the FCA removed the fixed £100 limit, letting card issuers set their own, so limits now vary. Payments from phones and watches with Face ID, fingerprint or passcode checks weren’t subject to the £100 cap. Read <a href=\"/blog/contactless-limit-scrapped/\">the contactless limit explained</a>.</p>"
     }
@@ -44,6 +52,18 @@
     {
       "q": "Does Tap to Pay cost more than a card reader?",
       "a": "Usually not: most providers charge their normal in-person rate. Check your provider’s pricing page."
+    },
+    {
+      "q": "Can I use Tap to Pay as my only card machine?",
+      "a": "Some small businesses do, but think about the risks: a flat battery, no signal or a broken phone stops card payments. Many sellers keep a back-up such as a spare reader. Check your provider's terms for how it handles offline situations."
+    },
+    {
+      "q": "Do I need a separate account for Tap to Pay?",
+      "a": "You need an account with a provider that supports it, and you take payments through that provider's app. Terms, fees and approval steps are set by the provider, so check them before you apply."
+    },
+    {
+      "q": "Can customers get a receipt if I only use my phone?",
+      "a": "Providers usually send receipts by email or text instead of printing them. Ask your provider how receipts and refunds are handled so customers who want a record can get one."
     }
   ],
   "related": [

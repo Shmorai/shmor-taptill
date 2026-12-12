@@ -1,0 +1,89 @@
+{
+  "updated": "2026-12-12",
+  "date": "2026-12-12",
+  "slug": "blog/vat-and-tax-on-card-machine-fees",
+  "type": "post",
+  "title": "VAT on Card Machine Fees: What You Can Reclaim",
+  "description": "Is there VAT on card machine fees in the UK? How HMRC treats processing fees, terminal rental and hardware, and what VAT-registered businesses can reclaim.",
+  "h1": "VAT and tax on card machine fees: what can a UK business reclaim?",
+  "eyebrow": "Guide · Fees",
+  "intro": "Card machine invoices can look confusing: some lines carry VAT and some do not. HMRC treats different parts of a card service differently, which affects what a VAT-registered business can reclaim. This guide explains, as of December 2026, how HMRC's VAT Finance Manual treats processing fees, terminal rental and hardware, when you can reclaim VAT, and how card fees sit among business expenses. General information, not tax advice.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1564986410613-97e0b371efe5",
+    "alt": "A black adding calculator on a desk",
+    "credit": "Dan Meyers",
+    "creditUrl": "https://unsplash.com/@dmey503"
+  },
+  "keywords": [
+    "vat on card machine fees",
+    "card machine vat",
+    "card processing fees vat uk",
+    "card terminal rental vat",
+    "can i reclaim vat on card machine",
+    "card machine fees tax deductible",
+    "merchant fees vat exempt",
+    "card reader vat",
+    "are card fees allowable expenses",
+    "card machine invoice vat"
+  ],
+  "cardText": "Which parts of a UK card machine bill carry VAT, what a VAT-registered business can reclaim and how card fees count as expenses.",
+  "sections": [
+    {
+      "h2": "Why some card machine charges have VAT and some do not",
+      "html": "<p>A card machine package is usually several things at once: a payment processing service, the terminal itself, and sometimes software or support. HMRC's VAT Finance Manual (VATFIN3160) treats these separately for UK customers:</p><div class=\"table-wrap\"><table><thead><tr><th>Charge</th><th>HMRC treatment (UK customer)</th></tr></thead><tbody><tr><td>Merchant fees (discounts), the percentage taken from each sale</td><td>Exempt</td></tr><tr><td>Joining fees and service charges for merchants</td><td>Exempt</td></tr><tr><td>Interchange fees</td><td>Exempt</td></tr><tr><td>Rental of a terminal</td><td>Standard rate</td></tr><tr><td>Rental of a terminal provided as an integral part of other exempt card services</td><td>Exempt</td></tr><tr><td>Sale of a terminal or related goods</td><td>Standard rate</td></tr></tbody></table></div><p class=\"source-note\">Source: HMRC VAT Finance Manual, VATFIN3160. Check the current manual text, because treatment can depend on how the supply is structured.</p><p>So the percentage taken from your card sales is normally an exempt charge with no VAT to reclaim, while a separate terminal purchase or rental can carry VAT at the standard rate.</p>"
+    },
+    {
+      "h2": "Can you reclaim VAT on a card machine?",
+      "html": "<p>GOV.UK's VAT guide (Notice 700) says you can reclaim VAT on goods and services used to make taxable supplies, normally by holding a <strong>valid VAT invoice</strong> from the supplier. You cannot reclaim VAT on items not used for your business, or VAT that relates to exempt supplies. The guide also says that if you make both taxable and exempt supplies you may be partly exempt and may not be able to reclaim all your input tax.</p><p>For a shop, café or salon making taxable sales, that usually means: if your card machine invoice shows VAT on a terminal purchase or rental, you can normally reclaim it on your VAT return, subject to the usual rules. If a line shows no VAT because it is exempt, there is nothing to reclaim on it. If your business is not VAT registered, VAT charged to you is simply a cost.</p>"
+    },
+    {
+      "h2": "Check your invoice line by line",
+      "html": "<p>Because bundled packages can mix exempt and standard-rated parts, check:</p><ul><li><strong>Is VAT shown on each line?</strong> Fees for processing and the monthly terminal charge may be handled differently.</li><li><strong>Is it a valid VAT invoice?</strong> It should show the supplier's VAT number; you need valid evidence to reclaim.</li><li><strong>Is the terminal rented or bought?</strong> HMRC lists sales and rentals separately.</li><li><strong>Is it a combined EPOS and card package?</strong> EPOS software and hardware may be taxed differently from payment processing. See our guide to <a href=\"/epos-systems/\">EPOS and till systems</a>.</li></ul><p>When comparing quotes, ask providers to say whether prices are ex VAT and which lines VAT applies to. Our <a href=\"/blog/card-machine-quote-summary-box/\">guide to the quote summary box</a> shows what a provider must tell you before you sign.</p>"
+    },
+    {
+      "h2": "Are card machine fees a business expense?",
+      "html": "<p>GOV.UK's guidance for the self-employed lists financial costs, such as insurance or bank charges, among allowable expenses. It does not name card processing fees specifically, so ask your accountant how to record them. In general, costs wholly and exclusively for the business can be claimed, and you can only claim the business share of mixed-use costs. Sole traders using the £1,000 trading allowance cannot claim expenses as well. Limited companies deduct allowable costs in their own accounts.</p><p>Keep monthly statements, which show the fees deducted from each day's takings, along with your VAT invoices. How the money reaches your bank is covered in <a href=\"/blog/when-do-card-machine-payments-reach-your-bank/\">when do card machine payments reach your bank?</a></p>"
+    },
+    {
+      "h2": "How this affects comparing providers",
+      "html": "<p>A quoted rate is not always like for like. A pay-as-you-go rate and a monthly plan can differ in which charges carry VAT, so compare the total cost to your business after VAT, not just the headline percentage. Our <a href=\"/card-machine-fees/\">card machine fees</a> page and the guide to <a href=\"/blog/pay-as-you-go-vs-subscription-card-fees/\">pay as you go vs subscription fees</a> explain the main cost types.</p><p class=\"note\"><strong>General information, not tax or financial advice.</strong> Tax treatment depends on your business and contract. Check the sources below and ask an accountant or HMRC about your own situation.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is there VAT on card machine transaction fees?",
+      "a": "Under HMRC's VAT Finance Manual, merchant fees (the discount taken from each sale) are exempt for UK customers, so they are not normally charged with VAT. Check your own invoice, because treatment can depend on how the supply is structured."
+    },
+    {
+      "q": "Is there VAT on card terminal rental?",
+      "a": "HMRC lists terminal rental as standard rate, but exempt where it is provided as an integral part of other exempt card services. Look at your invoice to see whether VAT is charged."
+    },
+    {
+      "q": "Can I reclaim VAT if I am not VAT registered?",
+      "a": "No. Only VAT-registered businesses reclaim input VAT, and only where the conditions are met. For everyone else, any VAT charged is part of the cost."
+    },
+    {
+      "q": "Are card machine fees tax deductible for sole traders?",
+      "a": "GOV.UK lists financial costs such as bank charges as allowable expenses for the self-employed but does not name card fees specifically. Ask your accountant, and note that claiming the £1,000 trading allowance means you cannot also claim expenses."
+    }
+  ],
+  "related": [
+    "card-machine-fees",
+    "blog/pay-as-you-go-vs-subscription-card-fees",
+    "blog/when-do-card-machine-payments-reach-your-bank"
+  ],
+  "sources": [
+    {
+      "title": "VATFIN3160 - Credit and debit cards: services and VAT treatment (HMRC VAT Finance Manual)",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/vat-finance-manual/vatfin3160"
+    },
+    {
+      "title": "VAT guide (VAT Notice 700): reclaiming input tax (GOV.UK)",
+      "url": "https://www.gov.uk/guidance/vat-guide-notice-700"
+    },
+    {
+      "title": "Expenses if you're self-employed (GOV.UK)",
+      "url": "https://www.gov.uk/expenses-if-youre-self-employed"
+    }
+  ]
+}
